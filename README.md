@@ -5,6 +5,7 @@
 - 첫 화면: https://revfactory.github.io/stay-3d/
 - 360도 둘러보기: https://revfactory.github.io/stay-3d/tour/
 - 사진과 비교: https://revfactory.github.io/stay-3d/compare/
+- 실제 숙소: [에어비앤비에서 보기](https://www.airbnb.co.kr/rooms/1562719102948222495)
 - 고화질 영상, 이미지 묶음, 블렌더 원본: [Releases](https://github.com/revfactory/stay-3d/releases/tag/v1.0)
 
 블렌더 원본은 Blender 4.5에서 열립니다. 마지막 색 보정은 따로 했기 때문에, 바로 렌더링하면 색감이 조금 다르게 나옵니다.
